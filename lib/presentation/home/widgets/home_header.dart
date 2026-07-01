@@ -34,8 +34,7 @@ class HomeHeader extends StatelessWidget {
         ),
         CircleAvatar(
           radius: 25.r,
-          backgroundImage:
-              const AssetImage("assets/images/Mask group.png"),
+          backgroundImage: const AssetImage("assets/images/images (1).png"),
         ),
       ],
     );
